@@ -1,0 +1,299 @@
+{
+  "v": 1,
+  "day": "2026-12-18",
+  "prev": "77352801baef225c23b12b5b4c9f69a23eca6860248cd741e99b59feef35adfb",
+  "fingerprint": "193d9528f51bb52582d9744877788b1658beef893d1fc69fa875dd1309894dd1",
+  "salt": "79e012d8242b44e355d6a160ac8e627352cbc10984afeb79a09133090c554587",
+  "picks": [
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401911235",
+      "start": "2026-12-18T19:00:00Z",
+      "home": "Loyola Chicago Ramblers",
+      "away": "Florida Atlantic Owls",
+      "market": "spread",
+      "side": "away",
+      "line": 2.5,
+      "decided_at": "2026-12-17T21:32:12Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401916294",
+      "start": "2026-12-18T22:30:00Z",
+      "home": "Indiana Hoosiers",
+      "away": "Missouri Tigers",
+      "market": "total",
+      "side": "over",
+      "line": 147.5,
+      "decided_at": "2026-12-17T21:32:12Z"
+    },
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401916294",
+      "start": "2026-12-18T22:30:00Z",
+      "home": "Indiana Hoosiers",
+      "away": "Missouri Tigers",
+      "market": "spread",
+      "side": "away",
+      "line": 9.5,
+      "decided_at": "2026-12-17T21:32:12Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401909714",
+      "start": "2026-12-19T00:00:00Z",
+      "home": "Pittsburgh Panthers",
+      "away": "Georgia State Panthers",
+      "market": "total",
+      "side": "under",
+      "line": 149.5,
+      "decided_at": "2026-12-17T21:32:12Z"
+    },
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401918984",
+      "start": "2026-12-19T00:00:00Z",
+      "home": "East Carolina Pirates",
+      "away": "Campbell Fighting Camels",
+      "market": "spread",
+      "side": "home",
+      "line": 1.5,
+      "decided_at": "2026-12-17T21:32:12Z"
+    },
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401919765",
+      "start": "2026-12-19T00:00:00Z",
+      "home": "Loyola Maryland Greyhounds",
+      "away": "Fairleigh Dickinson Knights",
+      "market": "spread",
+      "side": "home",
+      "line": 2.5,
+      "decided_at": "2026-12-18T03:31:00Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401920562",
+      "start": "2026-12-19T00:00:00Z",
+      "home": "Charleston Cougars",
+      "away": "Northern Colorado Bears",
+      "market": "total",
+      "side": "under",
+      "line": 163.5,
+      "decided_at": "2026-12-17T21:32:12Z"
+    },
+    {
+      "rule": "PR3-B",
+      "sport": "cbb",
+      "game_id": "401919037",
+      "start": "2026-12-19T00:30:00Z",
+      "home": "Wichita State Shockers",
+      "away": "South Carolina State Bulldogs",
+      "market": "spread",
+      "side": "away",
+      "line": 26.5,
+      "decided_at": "2026-12-18T04:21:44Z"
+    },
+    {
+      "rule": "PR1-A",
+      "sport": "nba",
+      "game_id": "401910137",
+      "start": "2026-12-19T00:30:00Z",
+      "home": "Brooklyn Nets",
+      "away": "Orlando Magic",
+      "market": "total",
+      "side": "over",
+      "line": 215.5,
+      "decided_at": "2026-12-17T23:37:24Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401922035",
+      "start": "2026-12-19T02:00:00Z",
+      "home": "Montana Grizzlies",
+      "away": "Pepperdine Waves",
+      "market": "total",
+      "side": "over",
+      "line": 137.5,
+      "decided_at": "2026-12-17T21:32:12Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401925952",
+      "start": "2026-12-19T02:00:00Z",
+      "home": "UC Santa Barbara Gauchos",
+      "away": "Weber State Wildcats",
+      "market": "total",
+      "side": "over",
+      "line": 147.5,
+      "decided_at": "2026-12-17T21:32:12Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401917577",
+      "start": "2026-12-19T03:00:00Z",
+      "home": "Saint Mary's Gaels",
+      "away": "Iona Gaels",
+      "market": "total",
+      "side": "under",
+      "line": 144.5,
+      "decided_at": "2026-12-17T21:32:12Z"
+    },
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401929626",
+      "start": "2026-12-19T03:00:00Z",
+      "home": "UC Irvine Anteaters",
+      "away": "New Mexico Lobos",
+      "market": "spread",
+      "side": "away",
+      "line": -4.5,
+      "decided_at": "2026-12-17T21:32:12Z"
+    }
+  ],
+  "results": [
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401911235",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 72,
+      "away_score": 50,
+      "settled_at": "2026-12-18T21:03:14Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401916294",
+      "status": "settled",
+      "result": "win",
+      "home_score": 92,
+      "away_score": 57,
+      "settled_at": "2026-12-19T00:25:33Z"
+    },
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401916294",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 92,
+      "away_score": 57,
+      "settled_at": "2026-12-19T00:25:33Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401909714",
+      "status": "settled",
+      "result": "win",
+      "home_score": 77,
+      "away_score": 70,
+      "settled_at": "2026-12-19T01:59:55Z"
+    },
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401918984",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 80,
+      "away_score": 89,
+      "settled_at": "2026-12-19T02:31:11Z"
+    },
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401919765",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 60,
+      "away_score": 68,
+      "settled_at": "2026-12-19T01:59:55Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401920562",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 87,
+      "away_score": 80,
+      "settled_at": "2026-12-19T02:04:53Z"
+    },
+    {
+      "rule": "PR3-B",
+      "sport": "cbb",
+      "game_id": "401919037",
+      "status": "settled",
+      "result": "win",
+      "home_score": 91,
+      "away_score": 65,
+      "settled_at": "2026-12-19T02:31:11Z"
+    },
+    {
+      "rule": "PR1-A",
+      "sport": "nba",
+      "game_id": "401910137",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 97,
+      "away_score": 101,
+      "settled_at": "2026-12-19T04:25:32Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401922035",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 64,
+      "away_score": 71,
+      "settled_at": "2026-12-19T04:25:32Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401925952",
+      "status": "settled",
+      "result": "win",
+      "home_score": 103,
+      "away_score": 79,
+      "settled_at": "2026-12-19T04:25:32Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401917577",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 83,
+      "away_score": 75,
+      "settled_at": "2026-12-19T06:29:58Z"
+    },
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401929626",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 88,
+      "away_score": 79,
+      "settled_at": "2026-12-19T06:29:58Z"
+    }
+  ],
+  "revealed_at": "2026-12-19T18:20:33Z",
+  "revealed_at_pt": "2026-12-19 10:20:33 PST"
+}
