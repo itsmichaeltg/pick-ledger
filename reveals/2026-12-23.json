@@ -1,0 +1,299 @@
+{
+  "v": 1,
+  "day": "2026-12-23",
+  "prev": "03a142314e3d4b1bc805d256e1a8cb17e6889b3fb86dbfd105990858d4814324",
+  "fingerprint": "4b711c018b8647d03b8df65be34697bb57b65d0b251936e16124cd5d0047d862",
+  "salt": "669db8ddbf0e753d221ee62575ce4fd75fadf0aa18204a1c29f3f4ae0a64812e",
+  "picks": [
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401928827",
+      "start": "2026-12-23T19:00:00Z",
+      "home": "Robert Morris Colonials",
+      "away": "Ohio Bobcats",
+      "market": "spread",
+      "side": "home",
+      "line": 6.5,
+      "decided_at": "2026-12-22T22:06:23Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401929173",
+      "start": "2026-12-23T20:30:00Z",
+      "home": "Boise State Broncos",
+      "away": "New Mexico Lobos",
+      "market": "total",
+      "side": "over",
+      "line": 163.5,
+      "decided_at": "2026-12-22T22:06:23Z"
+    },
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401920576",
+      "start": "2026-12-23T23:00:00Z",
+      "home": "Butler Bulldogs",
+      "away": "Marquette Golden Eagles",
+      "market": "spread",
+      "side": "away",
+      "line": -8.5,
+      "decided_at": "2026-12-22T22:06:23Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401911194",
+      "start": "2026-12-24T00:00:00Z",
+      "home": "Dayton Flyers",
+      "away": "SE Louisiana Lions",
+      "market": "total",
+      "side": "under",
+      "line": 143.5,
+      "decided_at": "2026-12-22T22:06:23Z"
+    },
+    {
+      "rule": "PR1-A",
+      "sport": "nba",
+      "game_id": "401910179",
+      "start": "2026-12-24T00:30:00Z",
+      "home": "Philadelphia 76ers",
+      "away": "Houston Rockets",
+      "market": "total",
+      "side": "under",
+      "line": 226.5,
+      "decided_at": "2026-12-22T22:06:23Z"
+    },
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401910179",
+      "start": "2026-12-24T00:30:00Z",
+      "home": "Philadelphia 76ers",
+      "away": "Houston Rockets",
+      "market": "total",
+      "side": "under",
+      "line": 226.5,
+      "decided_at": "2026-12-22T22:06:23Z"
+    },
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401910180",
+      "start": "2026-12-24T01:00:00Z",
+      "home": "Memphis Grizzlies",
+      "away": "Toronto Raptors",
+      "market": "total",
+      "side": "over",
+      "line": 216.5,
+      "decided_at": "2026-12-23T04:18:44Z"
+    },
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401910182",
+      "start": "2026-12-24T01:00:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Oklahoma City Thunder",
+      "market": "total",
+      "side": "over",
+      "line": 225.5,
+      "decided_at": "2026-12-23T04:18:44Z"
+    },
+    {
+      "rule": "PR2-D",
+      "sport": "nba",
+      "game_id": "401910182",
+      "start": "2026-12-24T01:00:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Oklahoma City Thunder",
+      "market": "spread",
+      "side": "away",
+      "line": 1.5,
+      "decided_at": "2026-12-23T04:18:44Z"
+    },
+    {
+      "rule": "PR3-C",
+      "sport": "nba",
+      "game_id": "401910182",
+      "start": "2026-12-24T01:00:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Oklahoma City Thunder",
+      "market": "spread",
+      "side": "away",
+      "line": 1.5,
+      "decided_at": "2026-12-23T04:18:44Z"
+    },
+    {
+      "rule": "PR1-D",
+      "sport": "cfb",
+      "game_id": "401874414",
+      "start": "2026-12-24T02:00:00Z",
+      "home": "New Mexico Lobos",
+      "away": "Liberty Flames",
+      "market": "total",
+      "side": "over",
+      "line": 43.5,
+      "decided_at": "2026-12-22T02:21:38Z"
+    },
+    {
+      "rule": "PR1-A",
+      "sport": "nba",
+      "game_id": "401910184",
+      "start": "2026-12-24T03:00:00Z",
+      "home": "Los Angeles Lakers",
+      "away": "Denver Nuggets",
+      "market": "total",
+      "side": "under",
+      "line": 235.5,
+      "decided_at": "2026-12-22T23:31:43Z"
+    },
+    {
+      "rule": "PR1-C",
+      "sport": "nba",
+      "game_id": "401910186",
+      "start": "2026-12-24T03:30:00Z",
+      "home": "LA Clippers",
+      "away": "Golden State Warriors",
+      "market": "spread",
+      "side": "home",
+      "line": 4.5,
+      "decided_at": "2026-12-23T04:18:44Z"
+    }
+  ],
+  "results": [
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401928827",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 74,
+      "away_score": 92,
+      "settled_at": "2026-12-23T21:35:55Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401929173",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 61,
+      "away_score": 73,
+      "settled_at": "2026-12-23T23:33:17Z"
+    },
+    {
+      "rule": "PR2-B",
+      "sport": "cbb",
+      "game_id": "401920576",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 77,
+      "away_score": 80,
+      "settled_at": "2026-12-24T01:19:00Z"
+    },
+    {
+      "rule": "PR2-A",
+      "sport": "cbb",
+      "game_id": "401911194",
+      "status": "settled",
+      "result": "win",
+      "home_score": 71,
+      "away_score": 54,
+      "settled_at": "2026-12-24T02:20:09Z"
+    },
+    {
+      "rule": "PR1-A",
+      "sport": "nba",
+      "game_id": "401910179",
+      "status": "settled",
+      "result": "win",
+      "home_score": 97,
+      "away_score": 124,
+      "settled_at": "2026-12-24T03:30:31Z"
+    },
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401910179",
+      "status": "settled",
+      "result": "win",
+      "home_score": 97,
+      "away_score": 124,
+      "settled_at": "2026-12-24T03:30:31Z"
+    },
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401910180",
+      "status": "settled",
+      "result": "win",
+      "home_score": 141,
+      "away_score": 104,
+      "settled_at": "2026-12-24T04:27:48Z"
+    },
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401910182",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 98,
+      "away_score": 108,
+      "settled_at": "2026-12-24T03:30:31Z"
+    },
+    {
+      "rule": "PR2-D",
+      "sport": "nba",
+      "game_id": "401910182",
+      "status": "settled",
+      "result": "win",
+      "home_score": 98,
+      "away_score": 108,
+      "settled_at": "2026-12-24T03:30:31Z"
+    },
+    {
+      "rule": "PR3-C",
+      "sport": "nba",
+      "game_id": "401910182",
+      "status": "settled",
+      "result": "win",
+      "home_score": 98,
+      "away_score": 108,
+      "settled_at": "2026-12-24T03:30:31Z"
+    },
+    {
+      "rule": "PR1-D",
+      "sport": "cfb",
+      "game_id": "401874414",
+      "status": "settled",
+      "result": "win",
+      "home_score": 34,
+      "away_score": 20,
+      "settled_at": "2026-12-24T06:27:57Z"
+    },
+    {
+      "rule": "PR1-A",
+      "sport": "nba",
+      "game_id": "401910184",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 110,
+      "away_score": 132,
+      "settled_at": "2026-12-24T06:27:57Z"
+    },
+    {
+      "rule": "PR1-C",
+      "sport": "nba",
+      "game_id": "401910186",
+      "status": "settled",
+      "result": "win",
+      "home_score": 114,
+      "away_score": 109,
+      "settled_at": "2026-12-24T06:27:57Z"
+    }
+  ],
+  "revealed_at": "2026-12-24T18:23:46Z",
+  "revealed_at_pt": "2026-12-24 10:23:46 PST"
+}
