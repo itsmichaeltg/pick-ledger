@@ -1,0 +1,79 @@
+{
+  "v": 1,
+  "day": "2026-12-25",
+  "prev": "9c902c32dd8ff91edc2783838d72cf3ae75ab3183f4b9411702fc4e7e91f16b7",
+  "fingerprint": "a8236bff8ad5bb755874d7412c4c29727f758db14788e8e88c3bf8bb28ceb1f5",
+  "salt": "93e4ee998c6dd3211329707a48380a02c2fc18c96f3e9e10f85bf9c760025192",
+  "picks": [
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401909097",
+      "start": "2026-12-25T17:00:00Z",
+      "home": "New York Knicks",
+      "away": "San Antonio Spurs",
+      "market": "total",
+      "side": "under",
+      "line": 214.5,
+      "decided_at": "2026-12-23T17:01:55Z"
+    },
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401909100",
+      "start": "2026-12-26T01:00:00Z",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "market": "total",
+      "side": "under",
+      "line": 226.5,
+      "decided_at": "2026-12-24T01:18:59Z"
+    },
+    {
+      "rule": "PR1-A",
+      "sport": "nba",
+      "game_id": "401909101",
+      "start": "2026-12-26T03:30:00Z",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets",
+      "market": "total",
+      "side": "under",
+      "line": 234.5,
+      "decided_at": "2026-12-24T04:27:48Z"
+    }
+  ],
+  "results": [
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401909097",
+      "status": "settled",
+      "result": "win",
+      "home_score": 91,
+      "away_score": 93,
+      "settled_at": "2026-12-25T20:20:06Z"
+    },
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401909100",
+      "status": "settled",
+      "result": "win",
+      "home_score": 107,
+      "away_score": 114,
+      "settled_at": "2026-12-26T03:37:10Z"
+    },
+    {
+      "rule": "PR1-A",
+      "sport": "nba",
+      "game_id": "401909101",
+      "status": "settled",
+      "result": "win",
+      "home_score": 108,
+      "away_score": 116,
+      "settled_at": "2026-12-26T06:28:16Z"
+    }
+  ],
+  "revealed_at": "2026-12-26T18:22:16Z",
+  "revealed_at_pt": "2026-12-26 10:22:16 PST"
+}
