@@ -1,0 +1,101 @@
+{
+  "v": 1,
+  "day": "2026-12-27",
+  "prev": "bb92fbbbdc14e7643f4553a58ba3c52538f0fae6ebfee1d9612c00bb34742f78",
+  "fingerprint": "4bd470f64092ce73579a9fcda6e3709742a88b78bf211cb5ad2dd3e8d86a7831",
+  "salt": "b8ff28c21ac94469dc35c5ef6fe7a1dad8a528d8a89e5f5e2e25a7e683e18d27",
+  "picks": [
+    {
+      "rule": "PR1-C",
+      "sport": "nba",
+      "game_id": "401910197",
+      "start": "2026-12-27T23:00:00Z",
+      "home": "Miami Heat",
+      "away": "Charlotte Hornets",
+      "market": "spread",
+      "side": "away",
+      "line": 9.5,
+      "decided_at": "2026-12-27T01:17:26Z"
+    },
+    {
+      "rule": "PR2-D",
+      "sport": "nba",
+      "game_id": "401910197",
+      "start": "2026-12-27T23:00:00Z",
+      "home": "Miami Heat",
+      "away": "Charlotte Hornets",
+      "market": "spread",
+      "side": "away",
+      "line": 9.5,
+      "decided_at": "2026-12-27T01:17:26Z"
+    },
+    {
+      "rule": "PR1-C",
+      "sport": "nba",
+      "game_id": "401910203",
+      "start": "2026-12-28T01:00:00Z",
+      "home": "Denver Nuggets",
+      "away": "Indiana Pacers",
+      "market": "spread",
+      "side": "away",
+      "line": 8.5,
+      "decided_at": "2026-12-27T02:22:07Z"
+    },
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401910203",
+      "start": "2026-12-28T01:00:00Z",
+      "home": "Denver Nuggets",
+      "away": "Indiana Pacers",
+      "market": "total",
+      "side": "over",
+      "line": 230.5,
+      "decided_at": "2026-12-27T02:22:07Z"
+    }
+  ],
+  "results": [
+    {
+      "rule": "PR1-C",
+      "sport": "nba",
+      "game_id": "401910197",
+      "status": "settled",
+      "result": "win",
+      "home_score": 123,
+      "away_score": 129,
+      "settled_at": "2026-12-28T02:16:21Z"
+    },
+    {
+      "rule": "PR2-D",
+      "sport": "nba",
+      "game_id": "401910197",
+      "status": "settled",
+      "result": "win",
+      "home_score": 123,
+      "away_score": 129,
+      "settled_at": "2026-12-28T02:16:21Z"
+    },
+    {
+      "rule": "PR1-C",
+      "sport": "nba",
+      "game_id": "401910203",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 125,
+      "away_score": 102,
+      "settled_at": "2026-12-28T03:30:22Z"
+    },
+    {
+      "rule": "PR2-C",
+      "sport": "nba",
+      "game_id": "401910203",
+      "status": "settled",
+      "result": "loss",
+      "home_score": 125,
+      "away_score": 102,
+      "settled_at": "2026-12-28T03:30:22Z"
+    }
+  ],
+  "revealed_at": "2026-12-28T18:20:27Z",
+  "revealed_at_pt": "2026-12-28 10:20:27 PST"
+}
