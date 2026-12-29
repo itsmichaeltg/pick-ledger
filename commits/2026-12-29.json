@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "day": "2026-12-29",
+  "prev": "59185b62a49c196c2654ab7b1642926e1061311bbec4ddb9c79179249e9421bc",
+  "fingerprint": "d737a55c000c01185bc4de55e1125b64fb857720410cef40443a479b8c14f0cd",
+  "pick_count": 37,
+  "committed_at": "2026-12-29T14:31:18Z",
+  "committed_at_pt": "2026-12-29 06:31:18 PST",
+  "first_game_start": "2026-12-29T17:00:00Z",
+  "first_game_start_pt": "2026-12-29 09:00:00 PST"
+}
