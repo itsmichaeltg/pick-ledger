@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "day": "2027-01-02",
+  "prev": "86b3d04574c3e31db713eac513daa5c1d999135defa73810fa1a946cbf28c126",
+  "fingerprint": "d5e86e072c6bd4b25e0f4de129b7f210fdae5640cd5e0bba3e5984b89757fe37",
+  "pick_count": 67,
+  "committed_at": "2027-01-02T14:37:46Z",
+  "committed_at_pt": "2027-01-02 06:37:46 PST",
+  "first_game_start": "2027-01-02T17:00:00Z",
+  "first_game_start_pt": "2027-01-02 09:00:00 PST"
+}
